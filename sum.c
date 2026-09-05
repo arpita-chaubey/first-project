@@ -1,5 +1,6 @@
 #include<stdio.h>
 int main() {
+  //program add two numbers
 int a, b, sum;
 printf("Enter first number :");
 scanf("%d", &a);
